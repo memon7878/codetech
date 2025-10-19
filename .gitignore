@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Deployment
+windsurf_deployment.yaml
+
+# Logs
+*.log

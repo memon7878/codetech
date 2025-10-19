@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeTech - Website Development Service by Ayan Memon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Authentication Check -->
+    <script>
+        // Check if user is logged in
+        const isLoggedIn = localStorage.getItem('codetech_logged_in');
+        if (isLoggedIn !== 'true') {
+            window.location.href = 'auth.html';
+        }
+    </script>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">CodeTech</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        <div class="particles"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">WEBSITE DEVELOPMENT SERVICE</h1>
+            <div class="hero-circle">
+                <h2 class="hero-name">Code<br>Tech</h2>
+            </div>
+            <h3 class="hero-subtitle">CodeTech - By Ayan Memon</h3>
+            <div class="hero-contact">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>CONTACT: <a href="tel:9978910787">9978910787</a></span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>EMAIL: <a href="mailto:ayan.memon7456@gmail.com">ayan.memon7456@gmail.com</a></span>
+                </div>
+            </div>
+            <div class="hero-pricing">
+                <p>FEE-PER WEBSITE ₹4,000 TO ₹15,000</p>
+            </div>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>CodeTech - Professional Web Development</h3>
+                    <p>Hi! I'm Ayan Memon, founder of CodeTech. We specialize in creating modern, responsive, and
+                        user-friendly websites. With expertise in HTML, CSS, JavaScript, and modern frameworks, we bring
+                        your digital vision to life.</p>
+                    <p>At CodeTech, we focus on delivering high-quality websites that not only look great but also perform
+                        exceptionally well. Whether you need a personal portfolio, business website, or e-commerce
+                        platform, we've got you covered.</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">UI/UX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Custom website development tailored to your needs. From simple landing pages to complex web
+                        applications.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first, responsive websites that look perfect on all devices and screen sizes.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive user interfaces with exceptional user experience design.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-Commerce Solutions</h3>
+                    <p>Complete e-commerce websites with payment integration and inventory management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Performance Optimization</h3>
+                    <p>Speed optimization and performance tuning for faster loading times.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing maintenance and technical support to keep your website running smoothly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <h3>Business Consulting Website</h3>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Business Consulting Website</h3>
+                        <p>Professional consulting website with modern UI</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <h3>E-Commerce Store</h3>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>E-Commerce Store</h3>
+                        <p>Modern online shopping platform with cart</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <h3>Corporate Business Website</h3>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Corporate Business Website</h3>
+                        <p>Professional business website with services</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <h3>Landing Page</h3>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Landing Page</h3>
+                        <p>Product launch landing page</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Plans</h2>
+            <p class="pricing-subtitle">Choose the perfect package for your needs</p>
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="pricing-title">Basic</h3>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">4,000</span>
+                    </div>
+                    <p class="pricing-description">Perfect for small businesses and startups</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 5 Pages</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Basic SEO Setup</li>
+                        <li><i class="fas fa-check"></i> Contact Form</li>
+                        <li><i class="fas fa-check"></i> Social Media Integration</li>
+                        <li><i class="fas fa-check"></i> 1 Month Support</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom Features</li>
+                        <li class="disabled"><i class="fas fa-times"></i> E-Commerce</li>
+                    </ul>
+                    <a href="#contact" class="pricing-button">Get Started</a>
+                </div>
+
+                <!-- Advanced Plan -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="pricing-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="pricing-title">Advanced</h3>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">7,000</span>
+                    </div>
+                    <p class="pricing-description">Ideal for growing businesses</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 10 Pages</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO</li>
+                        <li><i class="fas fa-check"></i> Contact & Booking Forms</li>
+                        <li><i class="fas fa-check"></i> Social Media Integration</li>
+                        <li><i class="fas fa-check"></i> 3 Months Support</li>
+                        <li><i class="fas fa-check"></i> Custom Features</li>
+                        <li><i class="fas fa-check"></i> Blog Integration</li>
+                    </ul>
+                    <a href="#contact" class="pricing-button">Get Started</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="pricing-title">Premium</h3>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">10,000</span>
+                        <span class="range">- 15,000</span>
+                    </div>
+                    <p class="pricing-description">Complete solution for enterprises</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Premium SEO</li>
+                        <li><i class="fas fa-check"></i> All Form Types</li>
+                        <li><i class="fas fa-check"></i> Full Social Integration</li>
+                        <li><i class="fas fa-check"></i> 6 Months Support</li>
+                        <li><i class="fas fa-check"></i> Custom Features</li>
+                        <li><i class="fas fa-check"></i> E-Commerce Ready</li>
+                    </ul>
+                    <a href="#contact" class="pricing-button">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:9978910787">9978910787</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:ayan.memon7456@gmail.com">ayan.memon7456@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div>
+                            <h4>Pricing</h4>
+                            <p>₹4,000 - ₹10,000 per website</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://wa.me/919978910787" target="_blank" class="social-icon" title="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+
+                        <a href="https://www.instagram.com/ayan_memon31" target="_blank" class="social-icon"
+                            title="Instagram"><i class="fab fa-instagram"></i></a>
+
+                        <a href="https://github.com/memon7878" target="_blank" class="social-icon" title="GitHub"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="websiteType" required>
+                                <option value="">Select Website Type *</option>
+                                <option value="Basic - ₹4,000">Basic Website (₹4,000)</option>
+                                <option value="Advanced - ₹7,000">Advanced Website (₹7,000)</option>
+                                <option value="Premium - ₹10,000-15,000">Premium Website (₹10,000-15,000)</option>
+                                <option value="E-Commerce">E-Commerce Website</option>
+                                <option value="Portfolio">Portfolio Website</option>
+                                <option value="Business">Business Website</option>
+                                <option value="Landing Page">Landing Page</option>
+                                <option value="Blog">Blog Website</option>
+                                <option value="Custom">Custom Project</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="form-group contact-method">
+                            <label class="contact-method-label">📩 Send via:</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="sendEmail" checked>
+                                    <span><i class="fas fa-envelope"></i> Email</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="sendWhatsApp" checked>
+                                    <span><i class="fab fa-whatsapp"></i> WhatsApp</span>
+                                </label>
+                            </div>
+                            <small class="contact-hint">✨ Select at least one method to send your message</small>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CodeTech. All rights reserved.</p>
+            <p>Website Development Service by Ayan Memon</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
